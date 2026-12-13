@@ -10,8 +10,19 @@ Write-Host "=============================="
 Write-Host "     EXPERIMENT DOWNLOADER"
 Write-Host "=============================="
 
-for ($i = 1; $i -le 8; $i++) {
-    Write-Host "$i. Experiment $i"
+$experimentNames = @(
+    "Text Preprocessing (English and Marathi)"
+    "N-Gram Language Models"
+    "POS Tagging and Named Entity Recognition (English and Marathi)"
+    "Text Classification with Naive Bayes"
+    "Dictionary-Based Sentiment Analysis"
+    "Word Embeddings with Word2Vec"
+    "BERT Text Classification with DistilBERT"
+    "LSTM Next-Word Prediction (English and Hindi)"
+)
+
+for ($i = 1; $i -le $experimentNames.Count; $i++) {
+    Write-Host "$i. $($experimentNames[$i - 1])"
 }
 
 Write-Host "0. Download All"
