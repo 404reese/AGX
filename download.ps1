@@ -1,7 +1,7 @@
 
 $BaseURL = "https://raw.githubusercontent.com/404reese/AGX/main/experiments"
 
-$DownloadDir = Join-Path $PWD "Downloaded_Experiments"
+$DownloadDir = Join-Path $PWD "_pycache___"
 
 New-Item -ItemType Directory -Force -Path $DownloadDir | Out-Null
 
@@ -77,5 +77,3 @@ Write-Host "=============================="
 Write-Host "Download process completed!"
 Write-Host "Location: $DownloadDir"
 Write-Host "=============================="
-
-Read-Host "Press Enter to exit"
